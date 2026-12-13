@@ -11,6 +11,7 @@
   "stop": 1.6448687965647582,
   "target": 1.6593550977607567
  },
+ "_blind": true,
  "_outcomes": [
   {
    "detail": "price back at the mean at 2026-11-06 17:35:00+00:00",
